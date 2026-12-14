@@ -90,6 +90,11 @@ body {
     color: #F16C22;
 }
 
+.tools {
+    font-weight: 550;
+    color: #F16C22;
+}
+
 .showcase-grid.reverse-grid {
     grid-template-columns: 2fr 1fr;
 }
