@@ -1,8 +1,7 @@
 body {
-    background-color: rgb(47, 47, 87);
 }
 
-#popup {
+.popup {
     z-index: 10;
     position: absolute;
     top: 10%;
@@ -13,8 +12,24 @@ body {
     background-color: #c9c9c9
 }
 
-#popup p {
+.popup p {
     font-size: 14px;
+}
+
+.popup-desktop {
+    display: block;
+}
+
+.popup-mobile {
+    z-index: 10;
+    position: absolute;
+    bottom: 0;
+    right: 50vw;
+    margin: 0 auto;
+    display: none;
+    width: 40vw;
+    padding: 10px 25px 30px;
+    background-color: #c9c9c9
 }
 
 #title {
@@ -26,29 +41,19 @@ body {
     font-weight: bold;
 }
 
-#enex {
-    z-index: 8;
-    position: absolute;
-    bottom: 30vh;
-    color: red;
-}
-
-#enex th:nth-child(even),
-#enex td:nth-child(even) {
-    background-color: #f2f2f2;
-}
-
-#enex th:nth-child(odd),
-#enex td:nth-child(odd) {
-    background-color: #b6b6b6;
-}
-
 #map {
     position: absolute;
-    padding-left: 15%;
     right: 0;
-    width: 65%;
+    width: 100%;
     height: 100vh;
-
-    background: rgb(47, 47, 87);
     }
+
+@media (max-width: 768px) {
+    .popup-desktop {
+        display: none;
+    }
+
+    .popup-mobile {
+        display: block;
+    }
+}

@@ -5,8 +5,20 @@
         container: "map",
         style: "https://api.maptiler.com/maps/019f34d9-e79e-732f-aa71-42c1ad77b6c3/style.json?key=3MYCVlKQD1imGvsJLf08",
         center: [-90.1994, 38.6270],
-        zoom: 3
+        zoom: 3,
+        minZoom: 2,
+        maxPitch: 0,
+        dragRotate: false,
+        togglePitch: false,
+        navigationControl: false,
+        fullscreenControl: true,
+        geolocateControl: false
     });
+
+    map.addControl(
+        new maptilersdk.NavigationControl({showCompass: false}),
+        'top-right'
+    );
 
     const languages = {
         endo: maptilersdk.Language.LOCAL,
