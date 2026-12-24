@@ -1,3 +1,5 @@
+ // Mapping Script
+ 
  import * as maptilersdk from "https://cdn.maptiler.com/maptiler-sdk-js/v5.0.0/maptiler-sdk.min.mjs";
     maptilersdk.config.apiKey = '3MYCVlKQD1imGvsJLf08';
 
@@ -36,3 +38,24 @@
             const selectedLanguage = event.target.value;
             map.setLanguage(languages[selectedLanguage]);
         });
+
+// Popup Script
+
+const panels = document.querySelectorAll(".panel");
+
+function removeActiveClasses() {
+  panels.forEach((panel) => {
+    panel.classList.remove("active");
+  });
+}
+
+panels.forEach((panel) => {
+  panel.addEventListener("click", () => {
+    if (panel.classList.contains("active")) {
+      removeActiveClasses();
+    } else {
+      removeActiveClasses();
+      panel.classList.add("active");
+    }
+  });
+});

@@ -1,6 +1,10 @@
 body {
 }
 
+.bold {
+  font-size: 15px;
+}
+
 .popup {
     z-index: 10;
     position: absolute;
@@ -23,13 +27,16 @@ body {
 .popup-mobile {
     z-index: 10;
     position: absolute;
+    display: block;
     bottom: 0;
     right: 50vw;
     margin: 0 auto;
-    display: none;
     width: 40vw;
     padding: 10px 25px 30px;
     background-color: #c9c9c9
+}
+
+.mobile-content {
 }
 
 #title {
@@ -43,17 +50,108 @@ body {
 
 #map {
     position: absolute;
+    top: 0;
     right: 0;
     width: 100%;
     height: 100vh;
     }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
     .popup-desktop {
         display: none;
     }
 
     .popup-mobile {
-        display: block;
+        display: none;
     }
+
+
+
+
+
+/* Mobile Test */
+:root {
+  --light-grey: #eeeeee;
+  --dark-grey: #6c6c75;
+  --accent-color: rgb(185, 52, 134);
+}
+
+/*=============== BASE ===============*/
+
+* {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--light-grey);
+  color: var(--dark-grey);
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+.container {
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  display: flex;
+  flex-direction: column;
+  height: 35vh;
+  max-width: 400px;
+}
+
+.panel {
+  position: relative;
+  border-radius: 20px;
+  background: var(--light-grey);
+  height: 48px;
+  margin: 10px;
+  box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.8),
+    5px 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: flex 0.5s linear;
+  overflow: hidden;
+}
+
+.panel.active {
+  flex-grow: 5; 
+}
+
+.setting-title {
+  display: flex;
+  margin: 12px 20px;
+}
+
+.setting-title h3 {
+  margin: 0 10px;
+}
+
+.panel.active .setting-title {
+  color: var(--accent-color);
+}
+
+.setting-content {
+  opacity: 0;
+  margin: 16px 20px;
+  line-height: 28px;
+  transition: opacity 0.2s ease-in;
+}
+
+setting-content p {
+  font-size: 14px;
+}
+
+.panel.active .setting-content {
+  opacity: 1;
+  transition: opacity 0.2s ease-in 0.3s;
+}
 }
