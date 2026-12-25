@@ -84,7 +84,6 @@ body {
 
 * {
   box-sizing: border-box;
-  font-size: 16px;
 }
 
 .container {
@@ -114,7 +113,7 @@ body {
 
 .panel.active {
   flex-grow: 5;
-  width: fit-content;
+  width: 80vw;
   overflow: scroll;
 }
 
@@ -132,10 +131,9 @@ body {
   margin: 16px 20px;
   line-height: 28px;
   transition: opacity 0.2s ease-in;
-  width: 45vw;
 }
 
-setting-content p {
+.setting-content p {
   font-size: 14px;
 }
 
