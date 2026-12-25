@@ -49,6 +49,9 @@ function removeActiveClasses() {
   });
 }
 
+    map.dragRotate.disable();
+    map.touchZoomRotate.disableRotation();
+
 panels.forEach((panel) => {
   panel.addEventListener("click", () => {
     if (panel.classList.contains("active")) {
