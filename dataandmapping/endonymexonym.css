@@ -57,6 +57,8 @@ body {
   .popup {
     width: fit-content;
     max-width: 75vw;
+    position: absolute;
+    top: 5%;
   }
   
   .popup-desktop {
@@ -107,7 +109,7 @@ body {
   transition: flex 0.5s linear;
   overflow: hidden;
   background-color: #c9c9c9;
-  width: 20vw;
+  width: 140px;
 }
 
 .panel.active {
@@ -116,13 +118,9 @@ body {
   overflow: scroll;
 }
 
-.setting-title {
+.setting-title h3 {
   display: flex;
   margin: 12px 20px;
-}
-
-.setting-title h3 {
-  margin: 0 10px;
 }
 
 .panel.active .setting-title {
